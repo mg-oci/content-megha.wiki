@@ -3,5 +3,6 @@
 Here is  my documentation
 
 |column1|column2|column3|
----|---|---|
-![Profile_foto](https://github.com/mg-oci/content-megha/blob/main/megha_foto2.jpg)
+---|---|---
+|col1 text|col2 text|col3 text|
+![profile_foto](https://github.com/mg-oci/content-megha/blob/main/megha_foto2.jpg)
